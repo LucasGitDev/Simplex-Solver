@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "simplex-solver"
+version = "0.1.0"
+description = "Algoritmo Simplex genérico em Python com exemplos práticos"
+authors = ["Lucas <devlucasteles@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+numpy = "^2.2.5"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.5"
+black = "^25.1.0"
+ruff = "^0.11.8"
+rich = "^14.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+test = "pytest"
+test-integration = "pytest -s tests/test_integration.py"
+lint = "ruff check simplex_solver"
+format = "black simplex_solver"
